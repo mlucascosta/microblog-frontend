@@ -1,0 +1,125 @@
+/* Dark Theme - Vaporwave Aesthetic */
+:root.dark-theme {
+  color-scheme: dark;
+  
+  /* Vaporwave Color Palette */
+  --color-primary: #8B5CF6; /* Neon Purple */
+  --color-secondary: #EC4899; /* Neon Pink */
+  --color-accent: #06B6D4; /* Neon Cyan */
+  --color-success: #10B981;
+  --color-warning: #F59E0B;
+  --color-error: #EF4444;
+  
+  /* Background Colors */
+  --bg-primary: linear-gradient(135deg, #0F0F14 0%, #1A1A23 50%, #2D2D3A 100%);
+  --bg-secondary: rgba(26, 26, 35, 0.95);
+  --bg-tertiary: rgba(45, 45, 58, 0.95);
+  --bg-card: rgba(26, 26, 35, 0.8);
+  --bg-glass: rgba(26, 26, 35, 0.5);
+  --bg-elevated: rgba(45, 45, 58, 0.9);
+  
+  /* Text Colors */
+  --text-primary: #D1D5DB;
+  --text-secondary: #9CA3AF;
+  --text-tertiary: #6B7280;
+  --text-quaternary: #4B5563;
+  --text-white: #FFFFFF;
+  --text-heading: #FFFFFF;
+  
+  /* Border Colors */
+  --border-primary: rgba(139, 92, 246, 0.3);
+  --border-secondary: rgba(236, 72, 153, 0.3);
+  --border-card: rgba(75, 85, 99, 0.5);
+  --border-input: rgba(75, 85, 99, 0.5);
+  
+  /* Shadow Colors */
+  --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.3);
+  --shadow-md: 0 4px 15px rgba(139, 92, 246, 0.3);
+  --shadow-lg: 0 10px 40px rgba(139, 92, 246, 0.4);
+  --shadow-glow: 0 0 20px rgba(139, 92, 246, 0.5);
+  --shadow-card: 0 4px 20px rgba(0, 0, 0, 0.3);
+  
+  /* Gradients */
+  --gradient-primary: linear-gradient(45deg, #8B5CF6, #EC4899);
+  --gradient-secondary: linear-gradient(45deg, #EC4899, #06B6D4);
+  --gradient-accent: linear-gradient(45deg, #06B6D4, #10B981);
+  --gradient-vaporwave: linear-gradient(45deg, #8B5CF6, #EC4899, #06B6D4);
+  --gradient-text: linear-gradient(45deg, #8B5CF6, #EC4899, #06B6D4);
+  
+  /* Component Specific */
+  --header-bg: rgba(26, 26, 35, 0.95);
+  --footer-bg: rgba(15, 15, 20, 0.95);
+  --card-bg: rgba(26, 26, 35, 0.5);
+  --card-hover-border: rgba(139, 92, 246, 0.5);
+  --input-bg: rgba(45, 45, 58, 0.5);
+  --input-focus-border: #8B5CF6;
+  --button-primary-bg: linear-gradient(45deg, #8B5CF6, #EC4899);
+  --button-secondary-bg: transparent;
+  --button-secondary-border: rgba(139, 92, 246, 0.5);
+  --scrollbar-track: rgba(26, 26, 35, 0.5);
+  --scrollbar-thumb: linear-gradient(45deg, #8B5CF6, #EC4899);
+}
+
+/* Dark Theme Specific Styles */
+:root.dark-theme body {
+  background: var(--bg-primary);
+  color: var(--text-primary);
+}
+
+:root.dark-theme .neon-glow {
+  box-shadow: 0 0 0.625rem rgba(139, 92, 246, 0.3);
+}
+
+:root.dark-theme .neon-glow:hover {
+  box-shadow: 0 0 1.25rem rgba(139, 92, 246, 0.6);
+}
+
+:root.dark-theme .text-gradient {
+  background: var(--gradient-text);
+  background-size: 200% 200%;
+  animation: gradient-shift 3s ease infinite;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+:root.dark-theme .card {
+  background: var(--card-bg);
+  border: 1px solid var(--border-card);
+}
+
+:root.dark-theme .card:hover {
+  border-color: var(--card-hover-border);
+  box-shadow: 0 1.25rem 2.5rem rgba(0, 0, 0, 0.3);
+}
+
+:root.dark-theme .btn-primary {
+  background: var(--button-primary-bg);
+  color: white;
+  box-shadow: var(--shadow-md);
+}
+
+:root.dark-theme .btn-primary:hover {
+  box-shadow: var(--shadow-lg);
+}
+
+:root.dark-theme .btn-secondary {
+  background: var(--button-secondary-bg);
+  border: 2px solid var(--button-secondary-border);
+  color: var(--text-primary);
+}
+
+:root.dark-theme .btn-secondary:hover {
+  background: rgba(139, 92, 246, 0.1);
+  border-color: #8B5CF6;
+  box-shadow: var(--shadow-glow);
+}
+
+/* Dark theme scrollbar */
+:root.dark-theme ::-webkit-scrollbar-track {
+  background: var(--scrollbar-track);
+}
+
+:root.dark-theme ::-webkit-scrollbar-thumb {
+  background: var(--scrollbar-thumb);
+}
